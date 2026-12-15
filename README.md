@@ -136,35 +136,18 @@ in Jupyter and run all cells.
 
 ## Deployment (Streamlit Community Cloud)
 
-The project is prepared for deployment, but it is **not deployed until
-the team completes these steps**:
+The app is deployed on Streamlit Community Cloud (Python 3.12):
 
-1. Fill in `CONTRIBUTIONS.md` with the real team details.
-2. Create a GitHub repository and push the project. Confirm that these
-   deployment files are included in the commit:
-   - `app.py`
-   - `requirements.txt`
-   - `model/churn_model.pkl`
-   - `model/feature_columns.json`
-   - `model/preprocess.py`
-   - `model/predict.py`
-   - `reports/metrics.json`
-   - `reports/model_comparison.csv`
-   - the chart PNG files in `reports/`
-   - `.streamlit/config.toml`
+- Live Demo: https://slahshnawy-churn-prediction.streamlit.app/
+- GitHub repository: https://github.com/slahshnawy04-collab/customer-churn-prediction
 
-   The trained model is intentionally not gitignored, because the app
-   needs it on Streamlit Cloud. The local dataset CSV remains ignored;
-   `train.py` downloads it when retraining.
-3. On [share.streamlit.io](https://share.streamlit.io), create an app
-   from the GitHub repository and branch.
-4. Set the main file path to `app.py`.
-5. In the app's advanced settings, select **Python 3.12** so the pinned
-   `scikit-learn`/`joblib` versions match the exported model.
-6. Deploy, open the app, run one prediction, and check all three tabs.
-7. Add the real deployed demo link here after that check succeeds:
-
-   `Demo: <add Streamlit Cloud URL after deployment>`
+To redeploy it, create an app on [share.streamlit.io](https://share.streamlit.io)
+from this repository's `main` branch, set the main file path to `app.py`, and
+select **Python 3.12** in the advanced settings so the pinned
+`scikit-learn`/`joblib` versions match the exported model. The trained model
+(`model/churn_model.pkl`) and the files in `reports/` are intentionally
+included in the repository because the deployed app needs them; the local
+dataset CSV remains gitignored and `train.py` downloads it when retraining.
 
 ## Team
 
