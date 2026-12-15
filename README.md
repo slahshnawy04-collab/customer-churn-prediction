@@ -1,5 +1,9 @@
 # Customer Churn Prediction
 
+## Live Demo
+
+Try the live Streamlit app: https://slahshnawy-churn-prediction.streamlit.app/
+
 Machine-learning course graduation project: predicting whether a telecom
 customer will churn, using the IBM Telco Customer Churn dataset, with a
 Jupyter notebook for the analysis/modeling and a Streamlit app for
