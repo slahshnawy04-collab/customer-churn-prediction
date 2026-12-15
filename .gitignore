@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+htmlcov/
+
+# Local dataset copy. train.py and the notebook download it when missing.
+# The trained model and reports are intentionally NOT ignored: the
+# Streamlit app needs model/churn_model.pkl and reports/ on deployment.
+data/*.csv
+
+# Secrets and local environment files
+.streamlit/secrets.toml
+.env
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
